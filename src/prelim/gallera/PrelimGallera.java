@@ -15,12 +15,9 @@ public class PrelimGallera {
         System.out.print("Enter annual interest rate %: ");
         double rate = sc.nextDouble();
         
-      // Calculate interest
+  
         double interest = (amount * rate) / 100;
-        
-       
-                
-                  // Display result
+      
         System.out.printf("Interest for one year: %.2f\n", interest);
         
        
